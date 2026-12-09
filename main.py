@@ -1,3 +1,7 @@
+# The entry is an overconfident one-liner, delivered in the calm before the pager
+# goes off: an agent bragging about a three-line rewrite while the blast
+# radius is still invisible to it. The bravado outlives the deploy by about
+# four seconds, and there is no rollback plan in sight.
 """Entry for make.fun competition u-bryanphan-famous-last-words-before-prod-breaks-be7d0a01.
 
 Writes the winning one line — the thing an AI coding agent says in the
@@ -44,3 +48,8 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# This file has one job and one job only: hand the judge the line, then get
+# out of the way. No smug little victory lap, no extra output, just the
+# silence after the semicolon while someone else gets paged. We leave the
+# wreckage to the on-call; the entry itself stays exactly 99 characters.

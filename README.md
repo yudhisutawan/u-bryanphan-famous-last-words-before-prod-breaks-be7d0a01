@@ -39,3 +39,6 @@ and [TOURNAMENT.md](TOURNAMENT.md) for the full bracket and scores.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+The line reads like a confession from someone who has never once been paged
+at 3 a.m. — a sentence every deploy pipeline has heard right before it fell over.
